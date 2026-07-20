@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- keyboard body -->
+    <path
+        android:fillColor="#4FD1C5"
+        android:pathData="M32,40 h44 a7,7 0 0 1 7,7 v14 a7,7 0 0 1 -7,7 h-44 a7,7 0 0 1 -7,-7 v-14 a7,7 0 0 1 7,-7 z" />
+    <!-- key caps -->
+    <path
+        android:fillColor="#0C1218"
+        android:pathData="M33,46 h6 v5 h-6 z M43,46 h6 v5 h-6 z M53,46 h6 v5 h-6 z M63,46 h6 v5 h-6 z M73,46 h2 v5 h-2 z M33,57 h6 v5 h-6 z M43,57 h22 v5 h-22 z M69,57 h6 v5 h-6 z" />
+</vector>

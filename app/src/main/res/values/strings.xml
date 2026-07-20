@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TV Key Remote</string>
+    <string name="service_label">TV Key Remote</string>
+    <string name="service_description">Watches for the keyboard keys you have mapped in the TV Key Remote app and performs the TV action you chose (Back, Home, volume, open an app…). It does not read screen content, does not record what you type, and never sends anything off this TV. Everything stays local.</string>
+</resources>
